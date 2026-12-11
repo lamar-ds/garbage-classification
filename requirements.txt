@@ -1,0 +1,9 @@
+tensorflow
+scikit-learn
+scikit-image
+numpy
+pandas
+matplotlib
+pillow
+joblib
+tqdm
